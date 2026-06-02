@@ -1,0 +1,22 @@
+{
+  "name": "web-assets",
+  "owner": {
+    "name": "Mathias Bang",
+    "email": "mathias.bang@hotmail.com"
+  },
+  "metadata": {
+    "description": "Claude Code plugin that converts local images and videos into web-ready assets via cwebp and ffmpeg."
+  },
+  "plugins": [
+    {
+      "name": "web-assets",
+      "source": "./",
+      "description": "Convert local images and videos into web-ready assets (WebP, AVIF, MP4, WebM, posters) via cwebp and ffmpeg.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Mathias Bang",
+        "email": "mathias.bang@hotmail.com"
+      }
+    }
+  ]
+}

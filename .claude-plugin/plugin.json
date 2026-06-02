@@ -1,0 +1,9 @@
+{
+  "name": "web-assets",
+  "version": "0.1.0",
+  "description": "Convert local images and videos into web-ready assets (WebP, AVIF, MP4, WebM, posters) via cwebp and ffmpeg.",
+  "author": {
+    "name": "Mathias Bang",
+    "email": "mathias.bang@hotmail.com"
+  }
+}
